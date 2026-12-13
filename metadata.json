@@ -1,0 +1,6 @@
+{
+  "name": "Sagar",
+  "description": "Sagar is an intelligent Android AI chatbot assistant featuring streaming multi-turn conversations, multimodal photo understanding, and local chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
